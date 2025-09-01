@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url(./images/folks2.jpg);
+    margin: auto;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+}
+
+.art_content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.art_content h3 {
+    font-size: 45px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.art_content p {
+    line-height: 1.7;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #606060;
+}
+
+.account_links {
+    margin-top: 40px;
+}
+
+.account_links a {
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 13px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.link_register {
+    background-color: #b1ca6d;
+    color: white;
+}
+
+.link_login {
+    border: 1px solid #b1ca6d;
+    color: #b1ca6d;
+}
+
+.form_header {
+    color: #b1ca6d;
+    margin-top: 40px;
+}
+
+.login_header {
+    color: #b1ca6d;
+    margin-top: 40px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.form {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4)), url(./images/children.jpg);
+    text-align: center;
+    width: 70%;
+    margin: 50px auto;
+    padding: 50px 10px;
+    border-radius: 10px;
+    justify-items: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+
+}
+
+.form_content {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form_group input,
+select {
+    padding: 8px;
+    width: 350px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+}
+
+.form_group h4,
+p,
+a {
+    text-align: center;
+    margin-top: 25px;
+    padding-bottom: 2px;
+    color: aliceblue;
+}
+
+.RegBtn {
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    text-align: center;
+    width: 130%;
+    height: 50px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #b1ca6d;
+    color: white;
+    border-radius: 13px;
+}
+
+.LoginBtn {
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    text-align: center;
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #b1ca6d;
+    color: white;
+    border-radius: 13px;
+}
+
+.form_group span {
+    font-size: 13px;
+    color: aliceblue;
+    padding: 12px 5px;
+}
+
+.class_container {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: -10px;
+    gap: 50px;
+    padding: 150px;
+}
+
+.class_header h1 {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 100px;
+    color: #b1ca6d;
+}
+
+.class_group h4 {
+    padding-top: 40px;
+}
+
+.class_group li {
+    padding-top: 10px;
+    text-decoration: none;
+    display: flex;
+}
+
+.class_group select {
+    margin-top: 20px;
+    width: 77%;
+    display: flex;
+}
+
+.paint {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url(./images/painting.jpg);
+    border-radius: 20px;
+    width: 100%;
+    height: 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+}
+
+.photo {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url(./images/photography.jpg);
+    border-radius: 20px;
+    width: 100%;
+    height: 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+}
+
+.sculpt {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url(./images/sculpting.jpg);
+    border-radius: 20px;
+    width: 100%;
+    height: 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+}
+
+.draw {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url(./images/drawing.jpg);
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    width: 100%;
+    height: 100px;
+    background-size: cover;
+    justify-content: center;
+}
+
+.class_group button {
+    justify-content: center;
+    align-items: center;
+    margin-top: -10px;
+    text-align: center;
+    width: 60%;
+    height: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #b1ca6d;
+    color: white;
+    border-radius: 10px;
+}
+
+.navUser {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4)), url(./images/children.jpg);
+    text-align: center;
+    width: 70%;
+    margin: 50px auto;
+    padding: 50px 10px;
+    border-radius: 10px;
+    justify-items: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navUser h4,
+h3 {
+    color: aliceblue;
+    line-height: 1.7;
+}
+
+.Last {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-top: 40px;
+    color: #b1ca6d;
+}
+
+.header1 {
+    color: #b1ca6d;
+}

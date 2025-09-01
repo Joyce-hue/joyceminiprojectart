@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whizby Arts - Registration</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="form_container">
+        <div class="form_content">
+            <div class="form_header">
+                <h2>Register to create an account</h2>
+            </div>
+            <form class="form">
+                <div class="form_group">
+                    <h4>First name</h4>
+                    <input type="text" id="RegFirstName">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Last name</h4>
+                    <input type="text" id="RegLastName">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Age</h4>
+                    <input type="number" id="RegAge">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Gender</h4>
+                    <select id="RegGender">
+                        <option value="">Select</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Email</h4>
+                    <input type="email" id="RegEmail">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Phone Number</h4>
+                    <input type="number" id="RegPhone">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Guardian's name</h4>
+                    <input type="text" id="RegGuardian">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Guardian's Phone Number</h4>
+                    <input type="number" id="RegGuardianum">
+                    <span></span>
+                </div>
+                <div class="form_group">
+                    <h4>Select Class</h4>
+                    <select id="RegClass">
+                        <option value="">Select</option>
+                        <option value="painting">Painting</option>
+                        <option value="sculpturing">Sculpting</option>
+                        <option value="drawing">Drawing</option>
+                        <option value="photography">Photograpy</option>
+                    </select>
+                    <span></span>
+                </div>
+                <div class="down">
+                    <div class="form_group">
+                        <p>Already have an account? <a href="./login.html">Login</a></p>
+                    </div>
+                    <div class="form_btn">
+                        <button id="RegBtn" type="button" class="RegBtn">Register</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="./register.js"></script>
+
+</html>
